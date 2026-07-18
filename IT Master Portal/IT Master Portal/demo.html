@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Orbit IT — Demo</title>
+  <link rel="stylesheet" href="./src/styles.css" />
+  <style>
+    .demo-icon { width: 20px; text-align: center; font-size: 15px; }
+    .bar-group:nth-child(1) .created-bar{height:42%}.bar-group:nth-child(1) .resolved-bar{height:30%}
+    .bar-group:nth-child(2) .created-bar{height:62%}.bar-group:nth-child(2) .resolved-bar{height:60%}
+    .bar-group:nth-child(3) .created-bar{height:46%}.bar-group:nth-child(3) .resolved-bar{height:54%}
+    .bar-group:nth-child(4) .created-bar{height:74%}.bar-group:nth-child(4) .resolved-bar{height:62%}
+    .bar-group:nth-child(5) .created-bar{height:66%}.bar-group:nth-child(5) .resolved-bar{height:64%}
+    .bar-group:nth-child(6) .created-bar{height:82%}.bar-group:nth-child(6) .resolved-bar{height:90%}
+    .bar-group:nth-child(7) .created-bar{height:55%}.bar-group:nth-child(7) .resolved-bar{height:43%}
+    .bar-group:nth-child(8) .created-bar{height:78%}.bar-group:nth-child(8) .resolved-bar{height:76%}
+    .bar-group:nth-child(9) .created-bar{height:90%}.bar-group:nth-child(9) .resolved-bar{height:98%}
+    .bar-group:nth-child(10) .created-bar{height:68%}.bar-group:nth-child(10) .resolved-bar{height:56%}
+    .bar-group:nth-child(11) .created-bar{height:84%}.bar-group:nth-child(11) .resolved-bar{height:82%}
+    .bar-group:nth-child(12) .created-bar{height:72%}.bar-group:nth-child(12) .resolved-bar{height:80%}
+    .bar-group:nth-child(13) .created-bar{height:92%}.bar-group:nth-child(13) .resolved-bar{height:80%}
+    .bar-group:nth-child(14) .created-bar{height:76%}.bar-group:nth-child(14) .resolved-bar{height:74%}
+  </style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">⌘</span><span>Orbit<span>IT</span></span></div>
+      <p class="nav-caption">Workspace</p>
+      <nav>
+        <button class="nav-item active"><span class="demo-icon">▦</span><span>Overview</span></button>
+        <button class="nav-item"><span class="demo-icon">◉</span><span>Service Desk</span><small>18</small></button>
+        <button class="nav-item"><span class="demo-icon">◇</span><span>Assets</span></button>
+        <button class="nav-item"><span class="demo-icon">▤</span><span>Infrastructure</span></button>
+        <button class="nav-item"><span class="demo-icon">✓</span><span>Security</span><small>3</small></button>
+        <button class="nav-item"><span class="demo-icon">♙</span><span>Team</span></button>
+      </nav>
+      <p class="nav-caption second">Manage</p>
+      <nav>
+        <button class="nav-item"><span class="demo-icon">⚙</span><span>Settings</span></button>
+        <button class="nav-item"><span class="demo-icon">?</span><span>Help center</span></button>
+      </nav>
+      <div class="support-card"><span>⚡</span><strong>Need urgent help?</strong><p>Our on-call engineer is available now.</p><button>Contact support →</button></div>
+      <button class="profile"><span class="avatar">JD</span><span><strong>Jamie Davis</strong><small>IT Administrator</small></span><span>⌄</span></button>
+    </aside>
+    <main>
+      <header class="topbar">
+        <label class="search"><span>⌕</span><input placeholder="Search tickets, assets, or people..." /><kbd>⌘ K</kbd></label>
+        <div class="top-actions"><button class="notification icon-button">♢<i></i></button><button class="create-button">＋ Create ticket</button></div>
+      </header>
+      <div class="content">
+        <div class="welcome">
+          <div><p>Saturday, 18 July</p><h1>Good evening, Jamie</h1><span>Here’s what’s happening across your IT environment.</span></div>
+          <div class="environment"><i></i><span><small>Environment</small><strong>All systems operational</strong></span><b>⌄</b></div>
+        </div>
+        <section class="metrics">
+          <article class="metric-card"><div class="metric-icon blue">◉</div><span class="more">•••</span><p>Open tickets</p><div class="metric-value">18</div><small class="positive">↓ 12% <span>from last month</span></small></article>
+          <article class="metric-card"><div class="metric-icon purple">▣</div><span class="more">•••</span><p>Assets online</p><div class="metric-value">1,248</div><small class="muted">of 1,273 devices</small></article>
+          <article class="metric-card"><div class="metric-icon green">⌁</div><span class="more">•••</span><p>System uptime</p><div class="metric-value">99.96%</div><small class="positive">↑ 0.08% <span>from last month</span></small></article>
+          <article class="metric-card"><div class="metric-icon orange">✓</div><span class="more">•••</span><p>Security score</p><div class="metric-value">92</div><small class="muted">Excellent posture</small></article>
+        </section>
+        <div class="dashboard-grid">
+          <section class="panel chart-panel">
+            <div class="panel-heading"><div><h2>Ticket activity</h2><p>Created vs resolved over 14 days</p></div><button class="period-button">Last 14 days⌄</button></div>
+            <div class="chart-summary"><div><span class="legend created"></span><small>Created</small><strong>126</strong></div><div><span class="legend resolved"></span><small>Resolved</small><strong>108</strong></div><span class="resolution">✓ 86% resolution rate</span></div>
+            <div class="chart"><div class="grid-lines"><i></i><i></i><i></i><i></i></div>
+              <div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div><div class="bar-group"><span class="bar created-bar"></span><span class="bar resolved-bar"></span></div>
+            </div>
+            <div class="chart-labels"><span>Jul 05</span><span>Jul 08</span><span>Jul 11</span><span>Jul 14</span><span>Today</span></div>
+          </section>
+          <section class="panel health-panel">
+            <div class="panel-heading"><div><h2>System health</h2><p>Live service availability</p></div><span class="live"><i></i> Live</span></div>
+            <div class="health-score"><div class="score-ring"><span>98<small>%</small></span></div><div><strong>All systems stable</strong><p>4 of 5 services operational</p></div></div>
+            <div class="services">
+              <div class="service-row"><i></i><span><strong>Core network</strong><small>99.99% uptime</small></span><em>Operational</em></div>
+              <div class="service-row"><i></i><span><strong>Microsoft 365</strong><small>99.96% uptime</small></span><em>Operational</em></div>
+              <div class="service-row"><i class="degraded"></i><span><strong>Customer portal</strong><small>99.81% uptime</small></span><em class="warning">Degraded</em></div>
+              <div class="service-row"><i></i><span><strong>Identity services</strong><small>99.99% uptime</small></span><em>Operational</em></div>
+            </div>
+            <button class="full-button">◉ Open status page</button>
+          </section>
+          <section class="panel ticket-panel">
+            <div class="panel-heading"><div><h2>Active tickets</h2><p>Track and resolve service requests</p></div><button class="text-button">View all →</button></div>
+            <div class="ticket-tabs"><button class="selected" data-filter="all">All</button><button data-filter="open">Open</button><button data-filter="in-progress">In progress</button><button data-filter="waiting">Waiting</button></div>
+            <div class="table-wrap"><table><thead><tr><th>Ticket</th><th>Priority</th><th>Status</th><th>Owner</th><th>Age</th></tr></thead>
+              <tbody>
+                <tr data-status="in-progress"><td><small>INC-2841</small><strong>VPN connection drops intermittently</strong></td><td><span class="priority high">High</span></td><td><span class="status in-progress"><i></i>In progress</span></td><td><span class="owner-avatar">MK</span>Maya</td><td class="age">◷ 12m</td></tr>
+                <tr data-status="waiting"><td><small>REQ-1930</small><strong>New laptop setup for design team</strong></td><td><span class="priority medium">Medium</span></td><td><span class="status waiting"><i></i>Waiting</span></td><td><span class="owner-avatar">JL</span>Jordan</td><td class="age">◷ 34m</td></tr>
+                <tr data-status="in-progress"><td><small>INC-2838</small><strong>Email delivery delayed for EU users</strong></td><td><span class="priority critical">Critical</span></td><td><span class="status in-progress"><i></i>In progress</span></td><td><span class="owner-avatar">AR</span>Alex</td><td class="age">◷ 48m</td></tr>
+                <tr data-status="open"><td><small>REQ-1927</small><strong>Adobe license access request</strong></td><td><span class="priority low">Low</span></td><td><span class="status open"><i></i>Open</span></td><td><span class="owner-avatar">PS</span>Priya</td><td class="age">◷ 1h</td></tr>
+              </tbody>
+            </table></div>
+          </section>
+        </div>
+        <footer><span>Orbit IT Operations Center</span><span>Last synced just now ☁</span></footer>
+      </div>
+    </main>
+  </div>
+  <script>
+    document.querySelectorAll(".ticket-tabs button").forEach((button) => button.addEventListener("click", () => {
+      document.querySelectorAll(".ticket-tabs button").forEach((item) => item.classList.remove("selected"));
+      button.classList.add("selected");
+      document.querySelectorAll("tbody tr").forEach((row) => row.hidden = button.dataset.filter !== "all" && row.dataset.status !== button.dataset.filter);
+    }));
+    document.querySelectorAll(".nav-item").forEach((button) => button.addEventListener("click", () => {
+      document.querySelectorAll(".nav-item").forEach((item) => item.classList.remove("active"));
+      button.classList.add("active");
+    }));
+  </script>
+</body>
+</html>
